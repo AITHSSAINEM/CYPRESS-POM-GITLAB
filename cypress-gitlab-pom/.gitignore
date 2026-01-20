@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Cypress outputs
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Reports
+cypress/reports/
+
+# Misc
+.DS_Store
+.env
+.env.*
